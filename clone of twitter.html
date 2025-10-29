@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Clone of twitter</title>
+</head>
+
+<body class="bg-black text-white">
+    <main>
+        <div class="three-box flex">
+            <div class="left-box w-[337px] hidden md:block">
+                <div class="w-82  space-y-9 p-4">
+                    <div class="text-3xl font-bold">
+                        <svg class="ml-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="40" height="40"
+                            color="#ffffff" fill="none">
+                            <path
+                                d="M3 21L10.5484 13.4516M21 3L13.4516 10.5484M13.4516 10.5484L8 3H3L10.5484 13.4516M13.4516 10.5484L21 21H16L10.5484 13.4516"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <nav class="flex flex-col space-y-4 text-lg font-medium ml-15">
+                        <a href="#" class="flex items-center space-x-3 p-2 rounded-lg">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M13.5 1.515a3 3 0 0 0-3 0L3 5.845a2 2 0 0 0-1 1.732V21a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-6h4v6a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V7.577a2 2 0 0 0-1-1.732l-7.5-4.33z" />
+                            </svg>
+                            <span>Home</span>
+                        </a>
+
+
+                        <a href="#" class="flex items-center space-x-3 p-2 rounded-lg">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21 21l-6-6m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0z" />
+                            </svg>
+                            <span>Explore</span>
+                        </a>
+
+                        <a href="#" class="flex items-center space-x-3 p-2">
+                            <svg class="w-8 h-8 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                width="24" height="24" color="#000000" fill="none">
+                                <path
+                                    d="M20 18.5011L18.349 7.93407C17.8603 4.80601 15.166 2.5 12 2.5C8.83398 2.5 6.13971 4.80601 5.65098 7.93407L4 18.5011"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M20 18.5C20 16.8431 16.4183 15.5 12 15.5C7.58172 15.5 4 16.8431 4 18.5C4 20.1569 7.58172 21.5 12 21.5C16.4183 21.5 20 20.1569 20 18.5Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M13 18.5H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span>Notifications</span>
+                        </a>
+
+                        <a href="#" class="flex items-center space-x-3 p-2">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21 10.5V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2h14a2 2 0 002-2v-4.5l-6 3-6-3V6l6 3 6-3z" />
+                            </svg>
+                            <span>Messages</span>
+                        </a>
+
+                        <a href="#" class="flex items-center space-x-3 p-2">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke-width="2" />
+                                <path d="M12 6v6l4 2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span>Grok</span>
+                        </a>
+
+                        <a href="#" class="flex items-center space-x-3 p-2">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m13-6.13a4 4 0 11-8 0 4 4 0 018 0zM7 10a4 4 0 100-8 4 4 0 000 8z"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span>Communities</span>
+                        </a>
+
+                        <a href="#" class="flex items-center space-x-3 p-2">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zM12 14c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span>Profile</span>
+                        </a>
+
+                        <a href="#" class="flex items-center space-x-3 p-2">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="1.5" />
+                                <circle cx="6" cy="12" r="1.5" />
+                                <circle cx="18" cy="12" r="1.5" />
+                            </svg>
+                            <span>More</span>
+                        </a>
+                        <button
+                            class=" mb-10 cursor-pointer w-[200px] h-[54px] bg-white text-black border rounded-[35px] hover:bg-gray-300">Post</button>
+                        <img src="" alt="">
+                    </nav>
+                </div>
+            </div>
+            <div class="w-[1px] h-[713px] bg-gray-600"></div>
+            <div class="middlle-box">
+                <div class="container w-[735px] h-[99vh] mx-w-[64rem] mx-auto overflow-y-auto ">
+                    <div
+                        class="flex font-bold gap-5 md:gap-10 justify-center h-16 md:h-20 items-center cursor-pointer p-4">
+                        <div class="w-1/2 text-center">For You</div>
+                        <div class="w-1/2 text-center">Following</div>
+                    </div>
+
+                    <div class="h-[1px] bg-gray-800 w-full"></div>
+
+                    <div class="profile w-full">
+                        <div class="flex gap-3 md:gap-5 p-4">
+                            <div>
+                                <img class="w-10 h-10 rounded-full"
+                                    src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_640.png"
+                                    alt="profile">
+                            </div>
+                            <input type="search"
+                                class="flex-1 h-10 text-base md:text-2xl bg-transparent text-white focus:outline-none focus:ring-1 focus:ring-black"
+                                placeholder="What's happening?">
+                        </div>
+                        <div class="flex items-center gap-2 md:gap-3 mt-3 px-3">
+                            <svg class="w-5 h-5 md:w-7 md:h-7 fill-blue-500" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 22C6.477 22 2 17.522 2 12C2 9.207 3.145 6.682 4.99 4.868M12 22C11.037 21.286 11.191 20.456 11.674 19.625C12.417 18.347 12.417 18.347 12.417 16.644C12.417 14.941 13.429 14.143 17 14.857C18.605 15.178 19.774 12.961 21.857 13.693M12 22C16.946 22 21.053 18.41 21.857 13.693M21.857 13.693C21.951 13.143 22 12.577 22 12C22 7.119 18.502 3.054 13.877 2.176M13.877 2.176C14.387 3.116 14.182 4.236 13.103 4.663C11.343 5.36 12.603 6.643 11.104 7.436C10.104 7.964 8.604 7.832 7.105 6.247C6.315 5.413 5.84 4.958 4.99 4.868M13.877 2.176C13.269 2.06 12.641 2 12 2C9.27 2 6.795 3.094 4.99 4.868"
+                                    stroke="#141B34" stroke-width="1.5" stroke-linejoin="round" />
+                            </svg>
+                            <a href="#" class="text-blue-400 text-sm md:text-base">Everyone can reply</a>
+                        </div>
+
+                        <div class="w-full h-[1px] bg-gray-800 my-4"></div>
+
+                        <div class="flex items-center justify-between p-3 gap-3">
+                            <div class="flex flex-wrap space-x-2 md:space-x-4 text-blue-600">
+                                <svg class="w-5 h-5 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8"></path>
+                                    <rect x="3" y="5" width="18" height="14" rx="2" ry="2"></rect>
+                                </svg>
+                                <svg class="w-5 h-5 cursor-pointer" fill="currentColor" viewBox="0 0 24 24">
+                                    <text x="0" y="15" font-size="12">GIF</text>
+                                </svg>
+                                <svg class="w-5 h-5 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path d="M12 4v16m8-8H4"></path>
+                                </svg>
+                                <svg class="w-5 h-5 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <circle cx="12" cy="12" r="4" />
+                                </svg>
+                                <svg class="w-5 h-5 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M8 15h8M9 9h6" />
+                                </svg>
+                                <svg class="w-5 h-5 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path d="M4 4h16v16H4zM8 4v16M16 4v16"></path>
+                                </svg>
+                                <svg class="w-5 h-5 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2"></path>
+                                </svg>
+                            </div>
+                            <button
+                                class="bg-gray-400 text-black cursor-pointer font-semibold px-3 md:px-4 py-1 rounded-full hover:bg-gray-500 transition">
+                                Post
+                            </button>
+                        </div>
+                        <div class="w-full h-[1px] bg-gray-800 my-4"></div>
+                        <div class="show h-10 p-3 flex justify-center text-blue-500 cursor-pointer">
+                            <h3>Show 1000 posts</h3>
+                        </div>
+                        <div class="w-full h-[1px] bg-gray-800 my-4"></div>
+                    </div>
+                    <div class="flex space-x-4 px-4 py-6 border-b border-gray-800">
+                        <img src="data:image/webp;base64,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"
+                            class="w-12 h-12 rounded-full cursor-pointer" alt="elon" />
+                        <div class="flex-1">
+                            <div class="flex items-center gap-1 text-sm">
+                                <span class="font-bold cursor-pointer hover:underline">Elon Musk</span>
+                                <svg class="w-4 h-4 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10" />
+                                </svg>
+                                <span class="text-gray-500">@elonmusk · Jun 29</span>
+                            </div>
+                            <p class="mt-1 text-base">❤️ Thanks for the kind birthday wishes ❤️</p>
+                            <div class="flex justify-between mt-3 text-gray-500 text-sm max-w-md cursor-pointer">
+                                <span>💬 50K</span>
+                                <span>🔁 26K</span>
+                                <span>❤️ 477K</span>
+                                <span>📊 52M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Narendra Modi Tweet -->
+                    <div class="flex space-x-4 px-4 py-6 border-b border-gray-800">
+                        <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTOfsm_2nu2XIqTtuNaz1ldiPA0b5k45dbQxv_hM0xTTEgsc4dwKtPYr-BgWipP0tXf6VIWpdKqmcc6BAEM7X431Queg4BLE7bmAV7C8XwJ6F0BHmo-ZQeMiKVq9wsYwCW7HkTNqcG30_k"
+                            class="w-12 h-12 rounded-full cursor-pointer" alt="modi" />
+                        <div class="flex-1">
+                            <div class="flex items-center gap-1 text-sm">
+                                <span class="font-bold cursor-pointer hover:underline">Narendra Modi</span>
+                                <svg class="w-4 h-4 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10" />
+                                </svg>
+                                <span class="text-gray-500">@narendramodi · 9h</span>
+                            </div>
+                            <p class="mt-1 text-base leading-snug">
+                                Birthday greetings to Union Minister Shri Bhupender Yadav Ji. He is working extensively
+                                towards boosting sustainable development and strengthening our fight against climate
+                                change. His passion towards environmental protection is commendable. Praying for his
+                                long and healthy life.
+                            </p>
+                            <span class="text-blue-400 text-sm cursor-pointer">Show more</span>
+                            <div class="flex justify-between mt-3 text-gray-500 text-sm max-w-md cursor-pointer">
+                                <span>💬 685</span>
+                                <span>🔁 2.1K</span>
+                                <span>❤️ 17K</span>
+                                <span>📊 1.4M</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-[1px] h-[713px] bg-gray-600"></div>
+            <div class="right-box">
+                <div class="container w-[449px] h-[713px] p-4 space-y-3 overflow-y-auto hidden md:block">
+                    <nav class="relative mb-4">
+                        <svg class="absolute top-[10px] left-3 w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-gray-400">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
+                        </svg>
+                        <input type="search" placeholder="Search"
+                            class="pl-10 min-w-60 w-100 h-10 bg-black border border-gray-800 rounded-[20px] px-4" />
+                    </nav>
+                    <div class="box1 ml-7 w-90 h-50 border border-gray-800 rounded-[14px] p-4 pt-2">
+                        <span class="font-bold mb-[5px] block">Subscribe to Premium</span>
+                        <h3>Subscribe to unlock new features and if </h3>
+                        <h3>eligible, receive a share of revenue.</h3>
+                        <button
+                            class=" font-bold mt-6 ml-3 text-[18px] cursor-pointer w-[150px] h-[50px] bg-blue-500 border border-blue-500 rounded-[30px]">Subscribe</button>
+                    </div>
+                    <div class="box2 pl-4 mt-6 ml-7 w-90 h-130 border border-gray-800 rounded-[14px] p-2">
+                        <span class="font-bold inline-block mb-5"> What's happening</span>
+                        <h3>Actors.Trending</h3>
+                        <span class="font-bold ml-1">ONE MONTH TO SOS2</span>
+                        <h3>2,192 posts</h3>
+                        <h3 class="mt-5">Only on X.Trending</h3>
+                        <span class="font-bold">#HBDBrajeshPathakDyCM</span>
+                        <h3>1,602 posts</h3>
+                        <h3 class="mt-6">Technology.Trending</h3>
+                        <span class="font-bold">factul Debates</span>
+                        <h3>89.5k posts</h3>
+                        <h3 class="mt-6">Trending in India</h3>
+                        <span class="font-bold">WHERE IS MEHFEEL</span>
+                        <h3>48.8k posts</h3>
+                        <a href="#JAISHREERAM" class="text-blue-500 text-lg cursur-pointer mt-5 inline-block"> Show
+                            More</a>
+                    </div>
+                    <div class="box-3 pl-4 p-2 mt-5 ml-7 w-90 h-66  border border-gray-800 rounded-[14px]">
+                        <span class="font-bold pl-3 inline-block mb-4"> Who to follow</span>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <img src="https://media.npr.org/assets/img/2022/02/05/ap22036722864852_custom-a6de44221bc6284f70cfc20db767509bc27d09df.jpg?s=1100&c=50&f=jpeg"
+                                    alt="Joe Rogan" class="w-10 h-10 text-[12px] rounded-full">
+                                <div>
+                                    <div class="flex items-center space-x-1">
+                                        <span class=" span1 font-bold">Joe Rogan</span>
+                                        <svg class="w-4 h-4 text-sky-500" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M22.25 12c0-5.65-4.6-10.25-10.25-10.25S1.75 6.35 1.75 12c0 5.65 4.6 10.25 10.25 10.25S22.25 17.65 22.25 12Zm-11.66 4.23-3.21-3.21a.75.75 0 0 1 1.06-1.06l2.18 2.18 5.18-5.19a.75.75 0 1 1 1.06 1.06l-6.24 6.25Z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-400">@joerogan</p>
+                                </div>
+                            </div>
+                            <button
+                                class="bg-white text-black px-4 py-1 rounded-full text-sm font-semibold hover:bg-gray-200">Follow</button>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <img src="https://www.presidentofindia.gov.in/sites/default/files/2025-04/president_of_india.jpg"
+                                    alt="President of India" class="w-10 h-10 rounded-full">
+                                <div>
+                                    <div class="flex items-center space-x-1">
+                                        <span class=" span1 font-bold">President of India</span>
+                                        <svg class="w-4 h-4 text-sky-500" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M22.25 12c0-5.65-4.6-10.25-10.25-10.25S1.75 6.35 1.75 12c0 5.65 4.6 10.25 10.25 10.25S22.25 17.65 22.25 12Zm-11.66 4.23-3.21-3.21a.75.75 0 0 1 1.06-1.06l2.18 2.18 5.18-5.19a.75.75 0 1 1 1.06 1.06l-6.24 6.25Z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-400">@rashtrapatibhvn</p>
+                                </div>
+                            </div>
+                            <button
+                                class="bg-white text-black px-4 py-1 rounded-full text-sm font-semibold hover:bg-gray-200">Follow</button>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <img src="https://press.farm/wp-content/uploads/2024/06/tim-cooks-personal-life.webp"
+                                    alt="Tim Cook" class="w-10 h-10 rounded-full">
+                                <div>
+                                    <div class="flex items-center space-x-1">
+                                        <span class="span1 font-bold">Tim Cook</span>
+                                        <svg class="w-4 h-4 text-sky-500" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M22.25 12c0-5.65-4.6-10.25-10.25-10.25S1.75 6.35 1.75 12c0 5.65 4.6 10.25 10.25 10.25S22.25 17.65 22.25 12Zm-11.66 4.23-3.21-3.21a.75.75 0 0 1 1.06-1.06l2.18 2.18 5.18-5.19a.75.75 0 1 1 1.06 1.06l-6.24 6.25Z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-400">@tim_cook</p>
+                                </div>
+                            </div>
+                            <button
+                                class="bg-white text-black px-4 py-1 rounded-full text-sm font-semibold hover:bg-gray-200">Follow</button>
+                        </div>
+                        <a href="#JAISHREERAM" class="text-blue-500 text-lg cursur-pointer mt-5 inline-block"> Show
+                            More</a>
+                    </div>
+                    <div class="box4 m-10  grid grid-cols-3 gap-2 text-gray-400">
+                        <a href="https://x.com/en/tos" class="q hover:underline">Term of Services</a>
+                        <a href="https://x.com/en/privacy" class="q hover:underline">Privacy Policy</a>
+                        <a href="https://help.x.com/en/rules-and-policies/x-cookies" class="q hover:underline">Cookie
+                            Policy</a>
+                        <a href="https://help.x.com/en/resources/accessibility"
+                            class="q hover:underline">Accessibility</a>
+                        <a href="https://business.x.com/en/help/troubleshooting/how-x-ads-work"
+                            class="q hover:underline">ads info</a>
+                        <select class="bg-black" onchange="window.open(this.value, '_blank')">
+                            <option class="text-white font-bold" value="">More...</option>
+                            <option class="text-white font-bold" value="https://about.x.com/en">About</option>
+                            <option class="text-white font-bold"
+                                value="https://help.x.com/en/using-x/download-the-x-app">Download the X app</option>
+                            <option class="text-white font-bold" value="https://business.x.com/en">X For Business
+                            </option>
+                            <option class="text-white font-bold" value="https://developer.x.com/en">Developers</option>
+                        </select>
+                        <div>&copy; 2025XCorp.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
